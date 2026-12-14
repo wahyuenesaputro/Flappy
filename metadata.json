@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Sky",
+  "description": "Game arcade terbang klasik bergaya ilustrasi cerah dengan kontrol responsif, siklus siang-malam, dan sistem medali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
